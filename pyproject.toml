@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exhibit-equipment-checks"
+description = "Exhibit Equipment Checks"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+exhibit-equipment-checks = "exhibit_equipment_checks:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["exhibit_equipment_checks"]
+
+[project.entry-points."exhibit_equipment.probes"]
+projector = "exhibit_equipment_checks:projector"
+sound = "exhibit_equipment_checks:sound"
+lighting = "exhibit_equipment_checks:lighting"
